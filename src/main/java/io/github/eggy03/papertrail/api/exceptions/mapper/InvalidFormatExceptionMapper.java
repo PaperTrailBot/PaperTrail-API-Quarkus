@@ -1,6 +1,5 @@
 package io.github.eggy03.papertrail.api.exceptions.mapper;
 
-import com.fasterxml.jackson.databind.exc.InvalidFormatException;
 import io.github.eggy03.papertrail.api.annotation.UTCClock;
 import io.github.eggy03.papertrail.api.exceptions.entity.ErrorResponse;
 import jakarta.ws.rs.core.Context;
@@ -9,6 +8,7 @@ import jakarta.ws.rs.core.UriInfo;
 import jakarta.ws.rs.ext.ExceptionMapper;
 import jakarta.ws.rs.ext.Provider;
 import org.jspecify.annotations.NonNull;
+import tools.jackson.databind.exc.InvalidFormatException;
 
 import java.time.Clock;
 
