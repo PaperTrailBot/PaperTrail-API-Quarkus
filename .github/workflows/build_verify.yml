@@ -24,8 +24,10 @@ jobs:
           java-version: 25
           cache: maven
 
-      - name: Make mvnw script executable
-        run: chmod +x ./mvnw
+      - name: Set up Maven
+        uses: stCarolas/setup-maven@v5
+        with:
+          maven-version: 3.9.11
 
       - name: Verify Build
-        run: ./mvnw clean verify
+        run: mvn -B clean verify
