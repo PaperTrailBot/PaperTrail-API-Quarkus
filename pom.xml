@@ -20,7 +20,7 @@
         <compiler-plugin.version>3.16.0</compiler-plugin.version>
         <surefire-plugin.version>3.7.0</surefire-plugin.version>
 
-        <org.mapstruct.version>1.6.3</org.mapstruct.version>
+        <org.mapstruct.version>1.7.0</org.mapstruct.version>
         <commons.lang3.version>3.20.0</commons.lang3.version>
         <lombok.version>1.18.48</lombok.version>
         <redisson.quarkus.version>4.5.0</redisson.quarkus.version>
